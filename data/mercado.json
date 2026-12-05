@@ -20,10 +20,10 @@
     {
       "id": "a80fcbdc-e820-4ea0-80bc-d786292daa95",
       "name": "IOGURTE",
-      "ok": false,
+      "ok": true,
       "count": 1,
       "price": 0,
-      "modifiedAt": 1796506286788
+      "modifiedAt": 1796511520650
     },
     {
       "id": "51f5c674-f5b9-4b30-b14d-b044551977f4",
