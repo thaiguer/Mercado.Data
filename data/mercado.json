@@ -12,10 +12,10 @@
     {
       "id": "db13e5ae-df9e-495a-b3a6-984813f4c6cc",
       "name": "DESINFETANTE",
-      "ok": false,
+      "ok": true,
       "count": 1,
       "price": 0,
-      "modifiedAt": 1796506276776
+      "modifiedAt": 1796511646096
     },
     {
       "id": "a80fcbdc-e820-4ea0-80bc-d786292daa95",
@@ -36,10 +36,10 @@
     {
       "id": "a2e4c35c-f8ab-465c-bb75-fe7ae0af4585",
       "name": "SORVETE DE FLOCOS",
-      "ok": false,
+      "ok": true,
       "count": 1,
       "price": 0,
-      "modifiedAt": 1794740312852
+      "modifiedAt": 1796511642512
     },
     {
       "id": "009d67c1-3004-4efb-ad8f-468cbf0023f8",
