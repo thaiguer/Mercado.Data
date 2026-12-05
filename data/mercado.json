@@ -4,10 +4,10 @@
     {
       "id": "a13b6025-2171-4119-b87d-de183954babe",
       "name": "BANANA",
-      "ok": false,
+      "ok": true,
       "count": 1,
       "price": 0,
-      "modifiedAt": 1794740323406
+      "modifiedAt": 1796511123052
     },
     {
       "id": "db13e5ae-df9e-495a-b3a6-984813f4c6cc",
