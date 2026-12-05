@@ -40,6 +40,14 @@
       "count": 1,
       "price": 0,
       "modifiedAt": 1794740312852
+    },
+    {
+      "id": "009d67c1-3004-4efb-ad8f-468cbf0023f8",
+      "name": "ÁGUA COM GÁS",
+      "ok": false,
+      "count": 1,
+      "price": 0,
+      "modifiedAt": 1796510910988
     }
   ],
   "deleted": [
